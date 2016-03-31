@@ -1,6 +1,6 @@
 # Welcome to the Chameleon wiki!
 
-## Chameleon is a mode switcher.
+## Chameleon is a sound mode switcher.
 
 ### Features:
 * setting of your phone's weekly ring schedule
